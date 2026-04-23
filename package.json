@@ -1,0 +1,11 @@
+{
+  "name": "gutu-app-playground",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "../../gutu-core/framework/core/*",
+    "../../libraries/*/framework/libraries/*",
+    "../../plugins/*/framework/builtin-plugins/*"
+  ]
+}
